@@ -1,0 +1,2 @@
+# tie-dye-workshop-indigo-minutes
+手工扎染工坊产品开发会议靛蓝纪要全栈系统——前端展示图案设计与植物染料色谱，后端手工艺人讨论轻柔录制，librosa降低染缸搅动声，Whisper识别扎结手法与染色次数，pyannote标记设计师与染娘，OpenAI生成系列主题与成本核算摘要
